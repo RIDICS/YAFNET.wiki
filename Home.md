@@ -8,7 +8,7 @@ _This section is currently in transition. Please bear with us during the transit
 * [Road Map](https://github.com/YAFNET/YAFNET/wiki/Road-Map)
 
 ## Installation
-* [Installation](https://github.com/YAFNET/YAFNET/wiki/Installation)
+* [Installation](https://github.com/RIDICS/YAFNET/wiki/Installation/)
 * [Installation on Windows Azure](https://github.com/YAFNET/YAFNET/wiki/Installation-on-Windows-Azure)
 * [YAF.NET Integration in to an existing ASP.NET Application](https://github.com/YAFNET/YAFNET/wiki/YAF.NET-Integration-in-to-an-existing-ASP.NET-Application)
 
