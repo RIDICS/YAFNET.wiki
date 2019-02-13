@@ -40,11 +40,11 @@ By default in IIS (Internet Information Server) expects the sites to be located 
 
 Copy and paste the generated machine key to your web.config in the &lt;system.web&gt; section.
 
-### STEP 4b. (OPTIONAL) MODIFY &quot;app.config&quot; FILE:
+### STEP 4b. MODIFY &quot;app.config&quot; FILE:
 
-1.  By default YAF is designed to be installed at the root application on any IIS web server. If you want YAF to be installed off of the main root in a sub folder, you need to modify the root key. Make sure the files in the /bin directory of the YAF zip file
- are copied to /bin directory on the root of your web server. Then open up &quot;app.config&quot; and uncomment the **YAF.AppRoot** key. Enter the value as the&nbsp; directory to your forum. Example: If you have install the forum in the directory
- &quot;/forum/yaf/&quot; you will need to uncomment/add key with name **YAF.AppRoot** and value &quot;/forum/yaf/&quot; to app.config.
+1.  Set OIDC credentials (ClientID and ClientSecret) and authentication provider URL.
+
+2. Set key &quot;LoginCheckBasePath&quot;. Value can be found on authentication provider URL + /.well-known/openid-configuration.
 
 ### STEP 4c. MODIFY &quot;mail.config&quot; FILE:
 
@@ -58,4 +58,4 @@ to your app.config or appSettings.
 
 1.  Open the file install/default.aspx on your web site. If you are testing on your local computer, under a directory called YetAnotherForum.Net, the address should be: http://localhost/yetanotherforum.net/install/
 
-2.  The wizard will guide you through the Install Process.
+2.  The wizard will guide you through the Install Process. In the installation process, you are going to create an admin user. This admin user must have the same username and email as an admin user in authentication provider. Without the same username and email, you will not be able to log in the forum and manage it.
